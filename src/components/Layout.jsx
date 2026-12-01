@@ -19,6 +19,15 @@ const ICONS = {
     </>
   ),
   star: <path d="M12 3.8l2.5 5.1 5.6.8-4 3.9.9 5.6L12 16.6l-5 2.6.9-5.6-4-3.9 5.6-.8z" />,
+  // หลังบ้าน: แผงควบคุม 4 ช่อง
+  panel: (
+    <>
+      <rect x="4" y="4" width="7" height="7" rx="1.8" />
+      <rect x="13" y="4" width="7" height="7" rx="1.8" />
+      <rect x="4" y="13" width="7" height="7" rx="1.8" />
+      <rect x="13" y="13" width="7" height="7" rx="1.8" />
+    </>
+  ),
 }
 
 const TABS = [
@@ -26,6 +35,7 @@ const TABS = [
   { to: '/learn', label: 'ความรู้', icon: 'book', c: '#FFC857', cd: '#DDA22A' },
   { to: '/chords', label: 'คอร์ด', icon: 'guitar', c: '#7CC4F0', cd: '#4E9CCB' },
   { to: '/saved', label: 'ที่เก็บไว้', icon: 'star', c: '#B79CFF', cd: '#8D6FE0' },
+  { to: '/admin', label: 'หลังบ้าน', icon: 'panel', c: '#7DD58A', cd: '#4A9A4F' }, // หลังบ้านแอป Ploy & Dream
 ]
 
 export function AppIcon({ icon, c, cd, size }) {
